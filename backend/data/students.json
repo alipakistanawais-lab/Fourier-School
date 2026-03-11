@@ -1,0 +1,30 @@
+﻿[
+  {
+    "id": "stu-1771820791418",
+    "studentNumber": "FIS202600001",
+    "firstName": "Sarah",
+    "lastName": "Johnson",
+    "dateOfBirth": "2015-03-20",
+    "gender": "Female",
+    "address": "456 School Road, Abuja, Nigeria",
+    "currentGrade": "primary-2",
+    "classRoom": null,
+    "section": null,
+    "enrollmentDate": "2026-02-23T04:26:31.418Z",
+    "academicStatus": "ACTIVE",
+    "guardianName": "Michael Johnson",
+    "guardianEmail": "admin@fourierschool.com",
+    "guardianPhone": "+2349035090858",
+    "fatherName": "Michael Johnson",
+    "motherName": "Linda Johnson",
+    "fatherOccupation": "",
+    "motherOccupation": "",
+    "emergencyContact": "+2349035090858",
+    "medicalInfo": "None",
+    "previousSchool": "Sunshine Kindergarten",
+    "applicationId": "app-1771818718770",
+    "applicationNumber": "FIS20260001",
+    "createdAt": "2026-02-23T04:26:31.418Z",
+    "updatedAt": "2026-02-23T04:26:31.418Z"
+  }
+]

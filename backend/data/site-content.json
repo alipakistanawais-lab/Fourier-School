@@ -1,0 +1,22 @@
+﻿{
+  "news": [
+    {
+      "id": "content-1772851864705-3479",
+      "title": "Sports Week - 2026",
+      "description": "Sports week is coming",
+      "date": "2026-03-09",
+      "tag": null,
+      "imageUrl": "/uploads/content/content-1772851864701-77737.jpg",
+      "linkUrl": null,
+      "section": "news",
+      "createdById": "cmm4f8elj00015h7nib3rxn2u",
+      "createdByName": "admin@fourierschool.com",
+      "createdByEmail": "admin@fourierschool.com",
+      "createdAt": "2026-03-07T02:51:04.705Z",
+      "updatedAt": "2026-03-07T02:51:04.705Z"
+    }
+  ],
+  "events": [],
+  "careers": [],
+  "alumni-success": []
+}

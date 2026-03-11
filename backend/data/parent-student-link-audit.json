@@ -1,0 +1,239 @@
+﻿[
+  {
+    "id": "ps-audit-1772595335111-48266",
+    "action": "LINK_REQUEST_DECIDED",
+    "actorUserId": "cmmbhdyt40000lpwwacfjagxu",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "STUDENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "details": {
+      "requestId": "psr-1772595325865-23265",
+      "status": "APPROVED",
+      "parentId": "cmmbhgqqw0003lpwwu9ju7ig2",
+      "studentId": "cmmbhdytn0002lpww5q4xw5do"
+    },
+    "createdAt": "2026-03-04T03:35:35.111Z"
+  },
+  {
+    "id": "ps-audit-1772595325868-67572",
+    "action": "LINK_REQUEST_CREATED",
+    "actorUserId": "cmmbhgqqw0003lpwwu9ju7ig2",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "PARENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "details": {
+      "requestId": "psr-1772595325865-23265",
+      "parentId": "cmmbhgqqw0003lpwwu9ju7ig2",
+      "studentId": "cmmbhdytn0002lpww5q4xw5do"
+    },
+    "createdAt": "2026-03-04T03:35:25.868Z"
+  },
+  {
+    "id": "ps-audit-1772595325864-14808",
+    "action": "LINK_REQUEST_VERIFICATION_BYPASSED",
+    "actorUserId": "cmmbhgqqw0003lpwwu9ju7ig2",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "PARENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "details": {
+      "parentId": "cmmbhgqqw0003lpwwu9ju7ig2",
+      "studentId": "cmmbhdytn0002lpww5q4xw5do",
+      "identifier": "admin@fourierschool.com"
+    },
+    "createdAt": "2026-03-04T03:35:25.863Z"
+  },
+  {
+    "id": "ps-audit-1772158543060-47148",
+    "action": "LINK_REQUEST_DECIDED",
+    "actorUserId": "cmm4910tf0001mazxhyo1ofw7",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "STUDENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "details": {
+      "requestId": "psr-1772158528346-46435",
+      "status": "APPROVED",
+      "parentId": "cmm47cb4w0002kek0zpjnzyji",
+      "studentId": "cmm499b2100071107ouwblzzu"
+    },
+    "createdAt": "2026-02-27T02:15:43.059Z"
+  },
+  {
+    "id": "ps-audit-1772158528348-44480",
+    "action": "LINK_REQUEST_CREATED",
+    "actorUserId": "cmm47cb4w0002kek0zpjnzyji",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "PARENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "details": {
+      "requestId": "psr-1772158528346-46435",
+      "parentId": "cmm47cb4w0002kek0zpjnzyji",
+      "studentId": "cmm499b2100071107ouwblzzu"
+    },
+    "createdAt": "2026-02-27T02:15:28.348Z"
+  },
+  {
+    "id": "ps-audit-1772158528345-46181",
+    "action": "LINK_REQUEST_VERIFICATION_BYPASSED",
+    "actorUserId": "cmm47cb4w0002kek0zpjnzyji",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "PARENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "details": {
+      "parentId": "cmm47cb4w0002kek0zpjnzyji",
+      "studentId": "cmm499b2100071107ouwblzzu",
+      "identifier": "admin@fourierschool.com"
+    },
+    "createdAt": "2026-02-27T02:15:28.344Z"
+  },
+  {
+    "id": "ps-audit-1772158429669-12094",
+    "action": "LINK_REQUEST_CREATED",
+    "actorUserId": "cmm49df7z0000ik4sdkv8arth",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "PARENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.6133",
+    "details": {
+      "requestId": "psr-1772158429666-75568",
+      "parentId": "cmm49df7z0000ik4sdkv8arth",
+      "studentId": "cmlys8b2d00021ohs2b9ac184"
+    },
+    "createdAt": "2026-02-27T02:13:49.669Z"
+  },
+  {
+    "id": "ps-audit-1772158429665-26629",
+    "action": "LINK_REQUEST_VERIFICATION_BYPASSED",
+    "actorUserId": "cmm49df7z0000ik4sdkv8arth",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "PARENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.6133",
+    "details": {
+      "parentId": "cmm49df7z0000ik4sdkv8arth",
+      "studentId": "cmlys8b2d00021ohs2b9ac184",
+      "identifier": "STU-2024-001"
+    },
+    "createdAt": "2026-02-27T02:13:49.664Z"
+  },
+  {
+    "id": "ps-audit-1772158373888-41363",
+    "action": "LINK_REQUEST_VERIFICATION_FAILED",
+    "actorUserId": "cmm49c87i00081107haesy7wl",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "PARENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.6133",
+    "details": {
+      "parentId": "cmm49c87i00081107haesy7wl",
+      "studentId": "cmlys8b2d00021ohs2b9ac184",
+      "identifier": "STU-2024-001"
+    },
+    "createdAt": "2026-02-27T02:12:53.888Z"
+  },
+  {
+    "id": "ps-audit-1772158254102-10176",
+    "action": "LINK_REQUEST_VERIFICATION_FAILED",
+    "actorUserId": "cmm47cb4w0002kek0zpjnzyji",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "PARENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "details": {
+      "parentId": "cmm47cb4w0002kek0zpjnzyji",
+      "studentId": "cmm499b2100071107ouwblzzu",
+      "identifier": "admin@fourierschool.com"
+    },
+    "createdAt": "2026-02-27T02:10:54.102Z"
+  },
+  {
+    "id": "ps-audit-1772157917783-28432",
+    "action": "LINK_REQUEST_STUDENT_NOT_FOUND",
+    "actorUserId": "cmm47cb4w0002kek0zpjnzyji",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "PARENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "details": {
+      "identifier": "admin@fourierschool.com"
+    },
+    "createdAt": "2026-02-27T02:05:17.783Z"
+  },
+  {
+    "id": "ps-audit-1772157915963-34686",
+    "action": "LINK_REQUEST_STUDENT_NOT_FOUND",
+    "actorUserId": "cmm47cb4w0002kek0zpjnzyji",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "PARENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "details": {
+      "identifier": "admin@fourierschool.com"
+    },
+    "createdAt": "2026-02-27T02:05:15.962Z"
+  },
+  {
+    "id": "ps-audit-1772157229366-6052",
+    "action": "LINK_REQUEST_STUDENT_NOT_FOUND",
+    "actorUserId": "cmm47cb4w0002kek0zpjnzyji",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "PARENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+    "details": {
+      "identifier": "admin@fourierschool.com"
+    },
+    "createdAt": "2026-02-27T01:53:49.366Z"
+  },
+  {
+    "id": "ps-audit-1772156166821-43115",
+    "action": "LINK_REQUEST_DECIDED",
+    "actorUserId": "cmlys8b2200001ohsxv4qjovk",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "STUDENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.6133",
+    "details": {
+      "requestId": "psr-1772156166787-6338",
+      "status": "APPROVED",
+      "parentId": "cmm46le1t0000kek0sri6bwqn",
+      "studentId": "cmlys8b2d00021ohs2b9ac184"
+    },
+    "createdAt": "2026-02-27T01:36:06.821Z"
+  },
+  {
+    "id": "ps-audit-1772156166791-13502",
+    "action": "LINK_REQUEST_CREATED",
+    "actorUserId": "cmm46le1t0000kek0sri6bwqn",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "PARENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.6133",
+    "details": {
+      "requestId": "psr-1772156166787-6338",
+      "parentId": "cmm46le1t0000kek0sri6bwqn",
+      "studentId": "cmlys8b2d00021ohs2b9ac184"
+    },
+    "createdAt": "2026-02-27T01:36:06.791Z"
+  },
+  {
+    "id": "ps-audit-1772155822968-28581",
+    "action": "LINK_REQUEST_VERIFICATION_FAILED",
+    "actorUserId": "cmm46le1t0000kek0sri6bwqn",
+    "actorEmail": "admin@fourierschool.com",
+    "actorRole": "PARENT",
+    "ipAddress": "::1",
+    "userAgent": "Mozilla/5.0 (Windows NT; Windows NT 10.0; en-US) WindowsPowerShell/5.1.22621.6133",
+    "details": {
+      "parentId": "cmm46le1t0000kek0sri6bwqn",
+      "studentId": "cmlys8b2d00021ohs2b9ac184",
+      "identifier": "STU-2024-001"
+    },
+    "createdAt": "2026-02-27T01:30:22.968Z"
+  }
+]

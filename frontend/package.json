@@ -1,0 +1,40 @@
+{
+  "name": "fourier-school-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fourier International School Website - Professional school website with admission system",
+  "scripts": {
+    "dev": "next dev",
+    "prebuild": "node ./scripts/generate-build-version.js",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "deploy:vps": "bash ./scripts/deploy-vps.sh"
+  },
+  "keywords": [
+    "school",
+    "education",
+    "website",
+    "nextjs",
+    "nigeria"
+  ],
+  "author": "Fourier International School",
+  "license": "MIT",
+  "dependencies": {
+    "@types/node": "^25.3.0",
+    "@types/react": "^19.2.14",
+    "next": "^16.1.6",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/react-dom": "^19.2.3",
+    "autoprefixer": "^10.4.24",
+    "eslint": "^9.39.3",
+    "eslint-config-next": "^16.1.6",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.19"
+  }
+}

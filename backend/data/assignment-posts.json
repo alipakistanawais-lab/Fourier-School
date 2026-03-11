@@ -1,0 +1,40 @@
+﻿[
+  {
+    "id": "asgmt-1772598778236-92244",
+    "title": "web development",
+    "description": "create home and contact us page in react js",
+    "subject": "Web development",
+    "className": "JSS1-A",
+    "dueDate": "2026-03-04T00:00:00.000Z",
+    "attachmentUrl": "/uploads/assignments/assignment-1772598778232-43516.pdf",
+    "attachmentName": "FOURIER NEW PROFILE.updated.pdf",
+    "attachmentMimeType": "application/pdf",
+    "attachmentSize": 258882,
+    "createdById": "cmmbco7ma0001c9fciykiylap",
+    "createdByName": "admin@fourierschool.com",
+    "createdByEmail": "admin@fourierschool.com",
+    "createdAt": "2026-03-04T04:32:58.236Z",
+    "updatedAt": "2026-03-04T10:55:45.439Z",
+    "submissions": [
+      {
+        "studentId": "cmmbhdytn0002lpww5q4xw5do",
+        "studentName": "zain raza",
+        "studentNumber": "FIS202600001",
+        "submissionText": null,
+        "attachmentUrl": "/uploads/assignment-submissions/submission-1772621727467-69398.pdf",
+        "attachmentName": "FOURIER NEW PROFILE.updated.pdf",
+        "attachmentMimeType": "application/pdf",
+        "attachmentSize": 258882,
+        "status": "REJECTED",
+        "score": null,
+        "feedback": null,
+        "reviewedById": "cmmbco7ma0001c9fciykiylap",
+        "reviewedByName": "admin@fourierschool.com",
+        "reviewedAt": "2026-03-04T10:55:45.438Z",
+        "updatedAt": "2026-03-04T10:55:45.439Z",
+        "id": "sub-1772621727474-49495",
+        "createdAt": "2026-03-04T10:55:27.474Z"
+      }
+    ]
+  }
+]

@@ -1,0 +1,9 @@
+﻿{
+  "smtpHost": "smtp.resend.com",
+  "smtpPort": 587,
+  "smtpUser": "resend",
+  "smtpPass": "re_gJBtVX1K_Q7eWiRsGybjveFNsQJHK1cxJ",
+  "fromEmail": "Fourier School <admin@fourierschool.com>",
+  "updatedAt": "2026-02-28T09:58:14.777Z",
+  "updatedBy": "admin@fourierschool.com"
+}

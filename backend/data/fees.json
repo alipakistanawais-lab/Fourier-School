@@ -1,0 +1,42 @@
+[
+  {
+    "id": "tuition-primary",
+    "name": "Tuition Fee - Primary",
+    "amount": 150000,
+    "category": "tuition",
+    "term": "TERM1",
+    "year": 2026
+  },
+  {
+    "id": "tuition-secondary",
+    "name": "Tuition Fee - Secondary",
+    "amount": 200000,
+    "category": "tuition",
+    "term": "TERM1",
+    "year": 2026
+  },
+  {
+    "id": "activity-fee",
+    "name": "Activity Fee",
+    "amount": 25000,
+    "category": "activities",
+    "term": "TERM1",
+    "year": 2026
+  },
+  {
+    "id": "transport-fee",
+    "name": "Transport Fee",
+    "amount": 50000,
+    "category": "services",
+    "term": "TERM1",
+    "year": 2026
+  },
+  {
+    "id": "exam-fee",
+    "name": "Exam Registration Fee",
+    "amount": 15000,
+    "category": "exam",
+    "term": "TERM1",
+    "year": 2026
+  }
+]

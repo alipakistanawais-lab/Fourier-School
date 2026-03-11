@@ -1,0 +1,22 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4C1D95" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FACC15" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect x="80" y="120" width="1040" height="390" rx="32" fill="#111827" fill-opacity="0.35" />
+  <rect x="120" y="160" width="280" height="56" rx="28" fill="url(#accent)" />
+  <text x="260" y="198" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#4C1D95" font-weight="700">Excellence</text>
+  <text x="120" y="300" font-family="Arial, sans-serif" font-size="54" fill="#FFFFFF" font-weight="700">Fourier International School</text>
+  <text x="120" y="360" font-family="Arial, sans-serif" font-size="28" fill="#E5E7EB">World-class education in Akure, Nigeria</text>
+  <text x="120" y="420" font-family="Arial, sans-serif" font-size="22" fill="#FDE68A">Admissions Open 2026</text>
+  <circle cx="960" cy="320" r="92" fill="#FACC15" fill-opacity="0.15" />
+  <circle cx="1020" cy="360" r="48" fill="#F59E0B" fill-opacity="0.2" />
+  <text x="980" y="340" text-anchor="middle" font-family="Arial, sans-serif" font-size="48" fill="#FDE68A" font-weight="700">F</text>
+</svg>

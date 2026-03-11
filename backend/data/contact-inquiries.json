@@ -1,0 +1,21 @@
+﻿[
+  {
+    "id": "contact-1772871986229-34563",
+    "fullName": "Smoke Test User",
+    "email": "admin@fourierschool.com",
+    "phone": "+2349035090858",
+    "relationship": "community-member",
+    "inquiryType": "general",
+    "childName": null,
+    "childAge": null,
+    "gradeInterest": null,
+    "message": "Automated smoke test inquiry.",
+    "preferredContactMethod": "email",
+    "bestTimeToContact": null,
+    "status": "NEW",
+    "source": "WEBSITE_CONTACT_FORM",
+    "createdAt": "2026-03-07T08:26:26.229Z",
+    "ipAddress": "::1",
+    "userAgent": "node"
+  }
+]

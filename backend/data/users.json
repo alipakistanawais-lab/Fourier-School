@@ -1,0 +1,13 @@
+[
+  {
+    "id": "admin-001",
+    "email": "admin@fourierschool.com",
+    "password": "$2a$12$LH8QG8Z9qJpKd5X.vOQbTe8QvH1wHfA4xQzJzVK5YgKjH8O.6d7T2",
+    "firstName": "System",
+    "lastName": "Administrator",
+    "role": "SUPER_ADMIN",
+    "isActive": true,
+    "isVerified": true,
+    "createdAt": "2026-02-23T03:50:55.232Z"
+  }
+]

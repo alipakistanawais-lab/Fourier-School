@@ -1,0 +1,38 @@
+[
+  {
+    "id": "psr-1772595325865-23265",
+    "parentId": "cmmbhgqqw0003lpwwu9ju7ig2",
+    "studentId": "cmmbhdytn0002lpww5q4xw5do",
+    "status": "APPROVED",
+    "createdAt": "2026-03-04T03:35:25.865Z",
+    "approvedAt": "2026-03-04T03:35:35.106Z",
+    "updatedAt": "2026-03-04T03:35:35.107Z"
+  },
+  {
+    "id": "psr-1772158528346-46435",
+    "parentId": "cmm47cb4w0002kek0zpjnzyji",
+    "studentId": "cmm499b2100071107ouwblzzu",
+    "status": "APPROVED",
+    "createdAt": "2026-02-27T02:15:28.346Z",
+    "approvedAt": "2026-02-27T02:15:43.056Z",
+    "updatedAt": "2026-02-27T02:15:43.056Z"
+  },
+  {
+    "id": "psr-1772158429666-75568",
+    "parentId": "cmm49df7z0000ik4sdkv8arth",
+    "studentId": "cmlys8b2d00021ohs2b9ac184",
+    "status": "PENDING",
+    "createdAt": "2026-02-27T02:13:49.666Z",
+    "approvedAt": null,
+    "updatedAt": "2026-02-27T02:13:49.666Z"
+  },
+  {
+    "id": "psr-1772156166787-6338",
+    "parentId": "cmm46le1t0000kek0sri6bwqn",
+    "studentId": "cmlys8b2d00021ohs2b9ac184",
+    "status": "APPROVED",
+    "createdAt": "2026-02-27T01:36:06.787Z",
+    "approvedAt": "2026-02-27T01:36:06.817Z",
+    "updatedAt": "2026-02-27T01:36:06.818Z"
+  }
+]

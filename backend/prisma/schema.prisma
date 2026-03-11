@@ -1,0 +1,348 @@
+// Prisma Schema for Fourier School Management System
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+// ==================== AUTH & USERS ====================
+model User {
+  id        String   @id @default(cuid())
+  email     String   @unique
+  password  String
+  firstName String
+  lastName  String
+  phone     String?
+  role      String   @default("APPLICANT") // SUPER_ADMIN, ADMIN, PRINCIPAL, TEACHER, PARENT, APPLICANT
+  isActive  Boolean  @default(true)
+  isVerified Boolean @default(false)
+
+  // Relations
+  applications Application[]
+  students     Student[]
+  classes      AcademicClass[]
+  attendance   Attendance[]
+  grades       Grade[]
+  payments     Payment[]
+  invoices     Invoice[]
+  parentStudentRequests ParentStudentRequest[] @relation("ParentRequests")
+  parentStudentRelationships ParentStudentRelationship[] @relation("ParentRelationships")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("users")
+}
+
+// ==================== APPLICATIONS ====================
+model Application {
+  id                  String   @id @default(cuid())
+  applicationNumber   String   @unique
+  
+  // Student Information
+  firstName           String
+  lastName            String
+  dateOfBirth         String
+  gender              String
+  grade               String
+  address             String
+  
+  // Guardian Information
+  guardianName        String
+  guardianPhone       String
+  guardianEmail       String
+  fatherName          String?
+  motherName          String?
+  fatherOccupation    String?
+  motherOccupation    String?
+  
+  // Contact Information
+  phone               String
+  email               String
+  emergencyContact    String?
+  
+  // Educational Background
+  previousSchool      String?
+  currentGrade        String?
+  academicStrengths   String?
+  
+  // Additional Information
+  medicalInfo         String?
+  hearAboutUs         String?
+  educationalGoals    String?
+  preferredStartDate  String?
+  
+  // Application Status
+  status              String   @default("PENDING") // PENDING, APPROVED, REJECTED
+  notes               String?
+  
+  // Relationships
+  enrolledStudent     Student? @relation("ApplicationToStudent", fields: [enrolledStudentId], references: [id], onDelete: SetNull)
+  enrolledStudentId   String?  @unique
+  userId              String?
+  user                User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  
+  submittedAt         DateTime @default(now())
+  reviewedAt          DateTime?
+  reviewedBy          String?
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  @@map("applications")
+}
+
+// ==================== STUDENTS ====================
+model Student {
+  id                  String   @id @default(cuid())
+  studentNumber       String   @unique
+  firstName           String
+  lastName            String
+  dateOfBirth         String
+  gender              String
+  address             String
+  currentGrade        String
+  section             String?
+  
+  // Guardian Information
+  guardianName        String
+  guardianEmail       String
+  guardianPhone       String
+  fatherName          String?
+  motherName          String?
+  fatherOccupation    String?
+  motherOccupation    String?
+  
+  // Contact Information
+  emergencyContact    String?
+  medicalInfo         String?
+  previousSchool      String?
+  
+  // Enrollment
+  enrollmentDate      DateTime @default(now())
+  status              String   @default("ACTIVE") // ACTIVE, INACTIVE, TRANSFERRED, GRADUATED
+  
+  // Relationships
+  application         Application? @relation("ApplicationToStudent")
+  applicationNumber   String?
+  userId              String?
+  user                User?    @relation(fields: [userId], references: [id], onDelete: SetNull)
+  
+  classes             AcademicClass[]
+  attendance          Attendance[]
+  grades              Grade[]
+  invoices            Invoice[]
+  payments            Payment[]
+  parentLinkRequests  ParentStudentRequest[]
+  parentRelationships ParentStudentRelationship[]
+
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  @@map("students")
+}
+
+// ==================== ACADEMIC MANAGEMENT ====================
+model AcademicClass {
+  id          String   @id @default(cuid())
+  name        String
+  grade       String
+  section     String
+  classTeacher String?
+  capacity    Int      @default(50)
+  
+  // Relationships
+  students    Student[]
+  attendance  Attendance[]
+  grades      Grade[]
+  
+  teacherId   String?
+  teacher     User?    @relation(fields: [teacherId], references: [id], onDelete: SetNull)
+
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@unique([grade, section])
+  @@map("classes")
+}
+
+model Attendance {
+  id          String   @id @default(cuid())
+  status      String   // PRESENT, ABSENT, LATE, EXCUSED
+  date        String
+  remarks     String?
+  
+  // Relationships
+  studentId   String
+  student     Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  
+  classId     String
+  class       AcademicClass @relation(fields: [classId], references: [id], onDelete: Cascade)
+  
+  recordedBy  String?
+  recordedByUser User? @relation(fields: [recordedBy], references: [email], onDelete: SetNull)
+
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  @@unique([studentId, classId, date])
+  @@map("attendance")
+}
+
+model Grade {
+  id                  String   @id @default(cuid())
+  subject             String
+  firstAssessment     Float    @default(0)
+  secondAssessment    Float    @default(0)
+  exam                Float    @default(0)
+  totalScore          Float
+  grade               String   // A, B, C, D, F
+  gpa                 Float    @default(0)
+  term                String   @default("TERM1")
+  year                Int
+  
+  // Relationships
+  studentId           String
+  student             Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  
+  classId             String
+  class               AcademicClass @relation(fields: [classId], references: [id], onDelete: Cascade)
+  
+  recordedBy          String?
+  recordedByUser      User?    @relation(fields: [recordedBy], references: [email], onDelete: SetNull)
+
+  createdAt           DateTime @default(now())
+  updatedAt           DateTime @updatedAt
+
+  @@map("grades")
+}
+
+// ==================== FEES & PAYMENT MANAGEMENT ====================
+model Fee {
+  id        String   @id @default(cuid())
+  name      String
+  amount    Float
+  category  String   // tuition, transport, activities, exam, services, other
+  term      String   @default("TERM1")
+  year      Int
+
+  invoices  InvoiceFee[]
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@map("fees")
+}
+
+model Invoice {
+  id              String   @id @default(cuid())
+  invoiceNumber   String   @unique
+  
+  // Student Information
+  studentId       String
+  student         Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  studentName     String
+  studentNumber   String
+  class           String?
+  
+  // Invoice Details
+  totalAmount     Float
+  amountPaid      Float    @default(0)
+  balanceDue      Float
+  status          String   @default("PENDING") // PENDING, PARTIAL, PAID, OVERDUE
+  fees            InvoiceFee[]
+  payments        Payment[]
+  
+  // Dates
+  dueDate         String
+  term            String   @default("TERM1")
+  year            Int
+  notes           String?
+  
+  // Audit
+  createdBy       String?
+  createdByUser   User?    @relation(fields: [createdBy], references: [email], onDelete: SetNull)
+
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@map("invoices")
+}
+
+model InvoiceFee {
+  id        String @id @default(cuid())
+  invoiceId String
+  invoice   Invoice @relation(fields: [invoiceId], references: [id], onDelete: Cascade)
+  
+  feeId     String
+  fee       Fee    @relation(fields: [feeId], references: [id], onDelete: Restrict)
+
+  @@unique([invoiceId, feeId])
+  @@map("invoice_fees")
+}
+
+model Payment {
+  id              String   @id @default(cuid())
+  receiptNumber   String   @unique
+  
+  // Payment Details
+  amount          Float
+  paymentMethod   String   // CASH, BANK_TRANSFER, CHEQUE, ONLINE
+  paymentDate     String
+  status          String   @default("COMPLETED") // COMPLETED, PENDING, FAILED
+  referenceNumber String?
+  description     String?
+  notes           String?
+  
+  // Relationships
+  invoiceId       String
+  invoice         Invoice  @relation(fields: [invoiceId], references: [id], onDelete: Cascade)
+  
+  studentId       String
+  student         Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  studentName     String
+  
+  // Audit
+  recordedBy      String?
+  recordedByUser  User?    @relation(fields: [recordedBy], references: [email], onDelete: SetNull)
+
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@map("payments")
+}
+
+model ParentStudentRequest {
+  id        String   @id @default(cuid())
+  parentId  String
+  parent    User     @relation("ParentRequests", fields: [parentId], references: [id], onDelete: Cascade)
+  studentId String
+  student   Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  status    String   @default("PENDING") // PENDING, APPROVED, REJECTED
+  createdAt DateTime @default(now())
+  approvedAt DateTime?
+  updatedAt DateTime @updatedAt
+
+  @@index([parentId, status])
+  @@index([studentId, status])
+  @@unique([parentId, studentId, status], map: "parent_student_requests_parent_student_status_key")
+  @@map("parent_student_requests")
+}
+
+model ParentStudentRelationship {
+  id        String   @id @default(cuid())
+  parentId  String
+  parent    User     @relation("ParentRelationships", fields: [parentId], references: [id], onDelete: Cascade)
+  studentId String
+  student   Student  @relation(fields: [studentId], references: [id], onDelete: Cascade)
+  active    Boolean  @default(true)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  @@unique([parentId, studentId])
+  @@index([parentId, active])
+  @@index([studentId, active])
+  @@map("parent_student_relationships")
+}

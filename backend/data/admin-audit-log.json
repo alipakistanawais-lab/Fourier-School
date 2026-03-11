@@ -1,0 +1,91 @@
+﻿[
+  {
+    "id": "audit-1772873431598-31783",
+    "action": "PASSWORD_CHANGED",
+    "actorRole": "PARENT",
+    "actorEmail": "admin@fourierschool.com",
+    "actorId": "cmmg32ebz000011fjam5m7ioj",
+    "ipAddress": "::1",
+    "userAgent": "node",
+    "details": {
+      "userId": "cmmg32ebz000011fjam5m7ioj",
+      "userRole": "PARENT",
+      "revokeOtherSessions": true
+    },
+    "createdAt": "2026-03-07T08:50:31.598Z"
+  },
+  {
+    "id": "audit-1772873431372-25772",
+    "action": "PASSWORD_CHANGED",
+    "actorRole": "PARENT",
+    "actorEmail": "admin@fourierschool.com",
+    "actorId": "cmmg32ebz000011fjam5m7ioj",
+    "ipAddress": "::1",
+    "userAgent": "node",
+    "details": {
+      "userId": "cmmg32ebz000011fjam5m7ioj",
+      "userRole": "PARENT",
+      "revokeOtherSessions": true
+    },
+    "createdAt": "2026-03-07T08:50:31.372Z"
+  },
+  {
+    "id": "audit-1772872600360-86020",
+    "action": "PASSWORD_CHANGED",
+    "actorRole": "PARENT",
+    "actorEmail": "admin@fourierschool.com",
+    "actorId": "cmmg2kkxq00002mj6tfifhvq5",
+    "ipAddress": "::1",
+    "userAgent": "node",
+    "details": {
+      "userId": "cmmg2kkxq00002mj6tfifhvq5",
+      "userRole": "PARENT",
+      "revokeOtherSessions": true
+    },
+    "createdAt": "2026-03-07T08:36:40.360Z"
+  },
+  {
+    "id": "audit-1772872600116-43014",
+    "action": "PASSWORD_CHANGED",
+    "actorRole": "PARENT",
+    "actorEmail": "admin@fourierschool.com",
+    "actorId": "cmmg2kkxq00002mj6tfifhvq5",
+    "ipAddress": "::1",
+    "userAgent": "node",
+    "details": {
+      "userId": "cmmg2kkxq00002mj6tfifhvq5",
+      "userRole": "PARENT",
+      "revokeOtherSessions": true
+    },
+    "createdAt": "2026-03-07T08:36:40.116Z"
+  },
+  {
+    "id": "audit-1772872484772-72695",
+    "action": "AUTH_LOGOUT_ALL_DEVICES",
+    "actorRole": "ADMIN",
+    "actorEmail": "admin@fourierschool.com",
+    "actorId": "cmm5qhyuh000022q1rnbglpfv",
+    "ipAddress": "::1",
+    "userAgent": "node",
+    "details": {
+      "userId": "cmm5qhyuh000022q1rnbglpfv",
+      "role": "ADMIN"
+    },
+    "createdAt": "2026-03-07T08:34:44.772Z"
+  },
+  {
+    "id": "audit-1772871986230-5592",
+    "action": "CONTACT_INQUIRY_RECEIVED",
+    "actorRole": "SYSTEM",
+    "actorEmail": null,
+    "actorId": null,
+    "ipAddress": "::1",
+    "userAgent": "node",
+    "details": {
+      "inquiryId": "contact-1772871986229-34563",
+      "inquiryType": "general",
+      "email": "admin@fourierschool.com"
+    },
+    "createdAt": "2026-03-07T08:26:26.230Z"
+  }
+]
