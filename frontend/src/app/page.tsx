@@ -1,6 +1,28 @@
+import Image from 'next/image';
 import Link from 'next/link';
 import Layout from '@/components/layout/Layout';
 import HomeVideoShowcase from '@/components/sections/HomeVideoShowcase';
+
+const homepageMoments = [
+  {
+    title: 'Inspiring Classrooms',
+    description: 'Bright, engaging spaces where curiosity, confidence, and creativity grow every day.',
+    image: '/images/2.jpg',
+    accent: 'from-royal-purple-600/80 to-royal-purple-900/30'
+  },
+  {
+    title: 'Student Community',
+    description: 'A vibrant school environment that encourages collaboration, belonging, and leadership.',
+    image: '/images/3.jpg',
+    accent: 'from-school-yellow-500/75 to-royal-purple-700/25'
+  },
+  {
+    title: 'Beautiful Campus Life',
+    description: 'Modern surroundings designed to make learning feel joyful, memorable, and future-ready.',
+    image: '/images/4.jpg',
+    accent: 'from-royal-purple-500/75 to-black/30'
+  }
+];
 
 export default function HomePage() {
   return (
@@ -79,6 +101,70 @@ export default function HomePage() {
           <div className="hidden sm:block absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce-slow">
             <div className="scroll-indicator w-6 h-10 border-2 border-white/50 rounded-full flex justify-center">
               <div className="w-1 h-3 bg-white/70 rounded-full mt-2 animate-pulse"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Campus Moments Showcase */}
+      <section className="section-padding bg-gradient-to-br from-white via-royal-purple-50/40 to-school-yellow-50/30 relative overflow-hidden">
+        <div className="absolute top-10 left-10 w-48 h-48 bg-royal-purple-200/20 rounded-full blur-3xl"></div>
+        <div className="absolute bottom-10 right-10 w-64 h-64 bg-school-yellow-200/25 rounded-full blur-3xl"></div>
+
+        <div className="container relative z-10">
+          <div className="text-center mb-14 fade-in-on-scroll">
+            <span className="inline-flex items-center rounded-full border border-royal-purple-200 bg-white/80 px-4 py-2 text-sm font-semibold text-royal-purple-700 shadow-sm backdrop-blur-sm">
+              Campus Moments
+            </span>
+            <h2 className="heading-secondary text-gray-800 mt-5 mb-5">
+              See the <span className="text-gradient">Energy of Fourier</span>
+            </h2>
+            <p className="text-lg md:text-xl text-gray-600 max-w-3xl mx-auto leading-relaxed">
+              A modern glimpse into our classrooms, student community, and welcoming campus atmosphere.
+            </p>
+          </div>
+
+          <div className="grid lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
+            <div className="lg:col-span-7 group relative min-h-[420px] rounded-[2rem] overflow-hidden shadow-2xl shadow-royal-purple-200/30 border border-white/60 animate-float">
+              <Image
+                src={homepageMoments[0].image}
+                alt={homepageMoments[0].title}
+                fill
+                priority={false}
+                className="object-cover transition-transform duration-700 group-hover:scale-110"
+              />
+              <div className={`absolute inset-0 bg-gradient-to-t ${homepageMoments[0].accent} via-black/10 to-transparent`} />
+              <div className="absolute inset-x-0 bottom-0 p-6 sm:p-8 text-white">
+                <div className="glass-effect rounded-3xl p-5 sm:p-6 bg-black/20 border-white/15 max-w-xl">
+                  <p className="text-sm uppercase tracking-[0.25em] text-white/75 mb-3">Featured Experience</p>
+                  <h3 className="text-2xl sm:text-3xl font-bold text-white mb-3">{homepageMoments[0].title}</h3>
+                  <p className="text-white/90 leading-relaxed">{homepageMoments[0].description}</p>
+                </div>
+              </div>
+            </div>
+
+            <div className="lg:col-span-5 grid sm:grid-cols-2 lg:grid-cols-1 gap-6 lg:gap-8">
+              {homepageMoments.slice(1).map((moment, index) => (
+                <div
+                  key={moment.title}
+                  className="group relative min-h-[250px] rounded-[1.75rem] overflow-hidden shadow-xl shadow-royal-purple-100/40 border border-white/70 hover:-translate-y-2 transition-all duration-500"
+                  style={{ animation: `float 6s ease-in-out ${index === 0 ? '0.6s' : '1.2s'} infinite` }}
+                >
+                  <Image
+                    src={moment.image}
+                    alt={moment.title}
+                    fill
+                    className="object-cover transition-transform duration-700 group-hover:scale-110"
+                  />
+                  <div className={`absolute inset-0 bg-gradient-to-t ${moment.accent} via-black/10 to-transparent`} />
+                  <div className="absolute inset-x-0 bottom-0 p-5 text-white">
+                    <div className="rounded-2xl bg-black/20 backdrop-blur-md border border-white/10 p-4">
+                      <h3 className="text-xl font-bold text-white mb-2">{moment.title}</h3>
+                      <p className="text-sm text-white/85 leading-relaxed">{moment.description}</p>
+                    </div>
+                  </div>
+                </div>
+              ))}
             </div>
           </div>
         </div>
