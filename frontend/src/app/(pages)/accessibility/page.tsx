@@ -8,6 +8,7 @@ export default function AccessibilityPage() {
       <PageHeader
         title="Accessibility"
         subtitle="Our commitment to inclusive access for all students, parents, and staff."
+        backgroundImage="/images/5.jpg"
       />
 
       <Section background="white">

@@ -8,6 +8,7 @@ export default function TermsPage() {
       <PageHeader
         title="Terms of Service"
         subtitle="Guidelines for using our website, portals, and digital services."
+        backgroundImage="/images/4.jpg"
       />
 
       <Section background="white">

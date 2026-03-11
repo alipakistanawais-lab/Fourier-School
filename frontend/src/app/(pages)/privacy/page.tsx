@@ -8,6 +8,7 @@ export default function PrivacyPage() {
       <PageHeader
         title="Privacy Policy"
         subtitle="How we collect, use, and protect personal information across our school platforms."
+        backgroundImage="/images/3.jpg"
       />
 
       <Section background="white">

@@ -60,6 +60,7 @@ export default function FeesStructurePage() {
       <PageHeader
         title="Fees Structure"
         subtitle="Clear, structured tuition details with flexible payment options and transparent term breakdowns."
+        backgroundImage="/images/2.jpg"
       />
 
       <Section background="white">

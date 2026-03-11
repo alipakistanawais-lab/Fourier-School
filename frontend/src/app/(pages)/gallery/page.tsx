@@ -7,6 +7,31 @@ type GalleryCategory = 'All' | 'Campus' | 'Academics' | 'Community' | 'Events';
 
 const galleryItems = [
   {
+    title: 'Creative Arts and Performance Showcase',
+    image: '/images/1.jpg',
+    category: 'Events' as const
+  },
+  {
+    title: 'Interactive Classroom Learning Session',
+    image: '/images/2.jpg',
+    category: 'Academics' as const
+  },
+  {
+    title: 'Student Collaboration and Teamwork',
+    image: '/images/3.jpg',
+    category: 'Community' as const
+  },
+  {
+    title: 'Campus Spaces and Student Facilities',
+    image: '/images/4.jpg',
+    category: 'Campus' as const
+  },
+  {
+    title: 'School Celebration and Community Event',
+    image: '/images/5.jpg',
+    category: 'Events' as const
+  },
+  {
     title: 'Campus Walkthrough and Environment',
     image: '/images/IMG-20250724-WA0013.jpg',
     category: 'Campus' as const
@@ -65,8 +90,12 @@ export default function GalleryPage() {
 
   return (
     <Layout>
-      <section className="bg-gradient-to-r from-purple-700 to-pink-600 text-white py-16">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <section
+        className="relative text-white py-16"
+        style={{ backgroundImage: "url('/images/1.jpg')", backgroundSize: 'cover', backgroundPosition: 'center' }}
+      >
+        <div className="absolute inset-0 bg-purple-900/60" aria-hidden="true" />
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
           <h1 className="text-4xl font-bold">Gallery</h1>
           <p className="mt-4 text-purple-100">Snapshots of learning, creativity, and community at Fourier School.</p>
         </div>
